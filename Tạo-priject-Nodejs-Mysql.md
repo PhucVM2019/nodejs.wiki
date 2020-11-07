@@ -17,6 +17,7 @@ select * from customers;
 ```
 
 lỗi connect database Mysql: 
+khi kết nối vs 1 user mới trong mysql 
 ```sql
 /*sqlMessage: 'Client does not support authentication protocol requested by server; consider upgrading MySQL client',*/
 ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password  BY '0000';
