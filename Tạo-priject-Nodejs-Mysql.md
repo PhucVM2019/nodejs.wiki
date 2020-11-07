@@ -1,4 +1,4 @@
--npm init
+npm init
 npm install express mysql body-parser --save;
 
 vào mysql Tạo 1 Table:
@@ -14,4 +14,14 @@ CREATE TABLE IF NOT EXISTS `customers` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 
 select * from customers;
+```
+
+lỗi connect database Mysql: 
+```sql
+/*sqlMessage: 'Client does not support authentication protocol requested by server; consider upgrading MySQL client',*/
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password  BY '0000';
+FLUSH PRIVILEGES;
+
+SELECT * FROM mysql.user a WHERE User = 'root';
+select * From mysql.user
 ```
